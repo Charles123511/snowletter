@@ -6,9 +6,9 @@
 nav{position:absolute;right:max(3.3vw,env(safe-area-inset-right));top:max(3.8vh,env(safe-area-inset-top));display:flex;gap:.42rem}nav a{text-decoration:none}nav a,button{border:1px solid #97b1d75e;background:#0919329e;color:#e3e9f3;border-radius:22px;font:12px/1.15 Georgia,serif;padding:.44em .93em;cursor:pointer}nav a:hover,nav a:focus-visible,button:hover,button:focus-visible,button[aria-pressed=true]{background:#273850;color:#fff3d8;border-color:#e0cda8}
 .greeting{position:absolute;pointer-events:none;right:4.3%;bottom:4.6%;text-align:right;color:#fffaee;text-shadow:0 0 15px #95abd0,0 1px 5px #152038}.greeting h1{font:clamp(44px,5.8vw,115px)/.94 "Edwardian Script ITC","Kunstler Script","Snell Roundhand","Apple Chancery","URW Chancery L",cursive;margin:0;font-weight:400}.greeting p{font:10px/1.4 Georgia,serif;letter-spacing:.48em;margin:10px 0 0;color:#c3cfe1}
 /* Gold shimmer on the replacement l and the m; the l crossbar stays ivory. */
-.greeting h1 .gold-t{position:relative;display:inline-block;line-height:inherit;vertical-align:baseline}
-.greeting h1 .base-t{position:relative;z-index:1;display:inline-block}
-.greeting h1 .gold-l{position:absolute;z-index:2;left:0;top:0;width:100%;height:100%;display:block;text-align:center;line-height:inherit;color:#f4cc78;text-shadow:0 0 5px #f4cc7860,0 0 12px #e8b95a45;animation:gold-letter-shimmer 5.6s ease-in-out infinite;pointer-events:none}
+.greeting h1 .gold-t{position:relative;display:inline-block;line-height:inherit;vertical-align:baseline;isolation:isolate}
+.greeting h1 .base-t{position:relative;z-index:0;display:inline-block;transform:translateZ(0)}
+.greeting h1 .gold-l{position:absolute;z-index:2;left:0;top:0;width:100%;height:100%;display:block;text-align:center;line-height:inherit;transform:translateZ(1px);color:#f4cc78;text-shadow:0 0 5px #f4cc7860,0 0 12px #e8b95a45;animation:gold-letter-shimmer 5.6s ease-in-out infinite;pointer-events:none}
 .greeting h1 .gold-m{animation:gold-letter-shimmer 5.6s ease-in-out infinite}
 @keyframes gold-letter-shimmer{0%,100%{color:inherit;text-shadow:0 0 0 transparent}50%{color:#f4cc78;text-shadow:0 0 5px #f4cc7860,0 0 12px #e8b95a45}}
 @media(prefers-reduced-motion:reduce){.greeting h1 .gold-m{animation:none}}
