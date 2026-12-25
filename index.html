@@ -6,10 +6,9 @@
 nav{position:absolute;right:max(3.3vw,env(safe-area-inset-right));top:max(3.8vh,env(safe-area-inset-top));display:flex;gap:.42rem}nav a{text-decoration:none}nav a,button{border:1px solid #97b1d75e;background:#0919329e;color:#e3e9f3;border-radius:22px;font:12px/1.15 Georgia,serif;padding:.44em .93em;cursor:pointer}nav a:hover,nav a:focus-visible,button:hover,button:focus-visible,button[aria-pressed=true]{background:#273850;color:#fff3d8;border-color:#e0cda8}
 .greeting{position:absolute;pointer-events:none;right:4.3%;bottom:4.6%;text-align:right;color:#fffaee;text-shadow:0 0 15px #95abd0,0 1px 5px #152038}.greeting h1{font:clamp(44px,5.8vw,115px)/.94 "Edwardian Script ITC","Kunstler Script","Snell Roundhand","Apple Chancery","URW Chancery L",cursive;margin:0;font-weight:400}.greeting p{font:10px/1.4 Georgia,serif;letter-spacing:.48em;margin:10px 0 0;color:#c3cfe1}
 /* Gold shimmer on the replacement l and the m; the l crossbar stays ivory. */
-.greeting h1 .gold-t{display:inline-grid;grid-template-areas:"glyph";line-height:inherit;vertical-align:baseline;position:relative}
-.greeting h1 .base-t,.greeting h1 .gold-l{grid-area:glyph;align-self:start;justify-self:start}
-.greeting h1 .base-t{position:relative;z-index:1;display:block}
-.greeting h1 .gold-l{position:relative;z-index:2;display:block;text-align:left;line-height:inherit;color:#f4cc78;text-shadow:0 0 5px #f4cc7860,0 0 12px #e8b95a45;animation:gold-letter-shimmer 5.6s ease-in-out infinite;pointer-events:none}
+.greeting h1 .gold-t{display:inline-block;position:relative;line-height:inherit;vertical-align:baseline}
+.greeting h1 .gold-l{position:relative;display:inline-block;text-align:left;line-height:inherit;color:#f4cc78;text-shadow:0 0 5px #f4cc7860,0 0 12px #e8b95a45;animation:gold-letter-shimmer 5.6s ease-in-out infinite;pointer-events:none}
+.greeting h1 .gold-l::before{content:"";position:absolute;left:-.08em;top:.34em;width:.78em;border-top:.007em solid #fff8e8;pointer-events:none;animation:none}
 .greeting h1 .gold-m{animation:gold-letter-shimmer 5.6s ease-in-out infinite}
 @keyframes gold-letter-shimmer{0%,100%{color:inherit;text-shadow:0 0 0 transparent}50%{color:#f4cc78;text-shadow:0 0 5px #f4cc7860,0 0 12px #e8b95a45}}
 @media(prefers-reduced-motion:reduce){.greeting h1 .gold-m{animation:none}}
@@ -17,7 +16,7 @@ nav{position:absolute;right:max(3.3vw,env(safe-area-inset-right));top:max(3.8vh,
 </style>
 <main><canvas id="scene" role="img" aria-label="A silver fir in blue twilight. Gold and blue baubles, spiralling ribbons of light, a gold star, and wrapped gifts in the snow."></canvas>
 <nav aria-label="Animation and download"><button id="replay">↻ Replay</button><button id="snow" aria-pressed="false" aria-label="Heavier snowfall">Snow +</button><a id="source" href="" download="snowletter.html" lang="zh-CN">下载源码</a></nav>
-<div class="greeting"><h1>Merry Chris<span class="gold-t"><span class="base-t">t</span><span class="gold-l">l</span></span><span class="gold-m">m</span>as</h1><p>圣诞快乐 · 2026</p></div></main>
+<div class="greeting"><h1>Merry Chris<span class="gold-t"><span class="gold-l">l</span></span><span class="gold-m">m</span>as</h1><p>圣诞快乐 · 2026</p></div></main>
 <script>
 'use strict';
 const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d',{alpha:false});
