@@ -7,7 +7,7 @@ nav{position:absolute;right:max(3.3vw,env(safe-area-inset-right));top:max(3.8vh,
 .greeting{position:absolute;pointer-events:none;right:4.3%;bottom:4.6%;text-align:right;color:#fffaee;text-shadow:0 0 15px #95abd0,0 1px 5px #152038}.greeting h1{font:clamp(44px,5.8vw,115px)/.94 "Edwardian Script ITC","Kunstler Script","Snell Roundhand","Apple Chancery","URW Chancery L",cursive;margin:0;font-weight:400}.greeting p{font:10px/1.4 Georgia,serif;letter-spacing:.48em;margin:10px 0 0;color:#c3cfe1}
 /* Gold shimmer on the replacement l and the m; the l crossbar stays ivory. */
 .greeting h1 .gold-l{position:relative;display:inline-block;line-height:inherit;vertical-align:baseline;animation:gold-letter-shimmer 5.6s ease-in-out infinite}
-.greeting h1 .gold-l::after{content:"";position:absolute;z-index:3;left:-14%;top:calc(48% + 0.3cm);width:130%;height:0;border-top:.007em solid #fff8e8;border-radius:0;transform:translate(0.15cm,-0.25cm)!important;box-shadow:none;pointer-events:none}
+.greeting h1 .gold-l::after{content:"";position:absolute;z-index:3;left:-14%;top:calc(48% + 0.3cm);width:130%;height:0;border-top:.007em solid #fff8e8;border-radius:0;transform:translate(0.07cm,-0.25cm)!important;box-shadow:none;pointer-events:none}
 .greeting h1 .gold-m{animation:gold-letter-shimmer 5.6s ease-in-out infinite}
 @keyframes gold-letter-shimmer{0%,100%{color:inherit;text-shadow:0 0 0 transparent}50%{color:#f4cc78;text-shadow:0 0 5px #f4cc7860,0 0 12px #e8b95a45}}
 @media(prefers-reduced-motion:reduce){.greeting h1 .gold-l,.greeting h1 .gold-m{animation:none}}
